@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="manifest" href="manifest.json" />
+<title>PrintChap</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #4b3cff 70%, #ffea00 30%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.card {
+  text-align: center;
+}
+h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+p {
+  font-size: 1.2rem;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>PrintChap</h1>
+  <p>Your smart printing solution.</p>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./service-worker.js');
+}
+</script>
+</body>
+</html>
